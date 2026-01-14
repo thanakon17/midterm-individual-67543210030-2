@@ -1,6 +1,7 @@
 const db = require('../database/connection');
 
 class StudentRepository {
+    
     // Implement findAll
     async findAll(filters = {}) {
         return new Promise((resolve, reject) => {

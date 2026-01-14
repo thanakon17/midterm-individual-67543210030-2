@@ -26,5 +26,4 @@ function initializeDatabase() {
         created_at DATETIME DEFAULT CURRENT_TIMESTAMP
     )`);
 }
-
 module.exports = db;
