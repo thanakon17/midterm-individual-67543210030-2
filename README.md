@@ -38,7 +38,6 @@ midterm-individual/
 3. **Scalability:** สามารถขยายระบบ แก้ไข Database หรือเปลี่ยน Framework ได้ง่ายขึ้นโดยไม่กระทบส่วนอื่น
 
 ## 🚀 How to Run
-
 ```bash
 # 1. Clone repository (หากดาวน์โหลดมาแล้วข้ามขั้นตอนนี้)
 git clone [https://github.com/thanakon17/midterm-individual-67543210030-2]
