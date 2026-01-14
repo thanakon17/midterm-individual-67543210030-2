@@ -119,7 +119,6 @@ class StudentService {
 
         // 4. ลบข้อมูล
         await studentRepository.delete(id);
-        
         return { message: 'Student deleted successfully' };
     }
 }

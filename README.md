@@ -60,12 +60,14 @@ npm start
   - `major` (Ex: `?major=CS`)
   - `status` (Ex: `?status=active`)
 - **Success Response:** `200 OK`
+![alt text](image.png)
 
 ### 2. Get Student by ID (ดึงข้อมูลนักศึกษารายคน)
 - **URL:** `/api/students/:id`
 - **Method:** `GET`
 - **Example:** `/api/students/1`
 - **Success Response:** `200 OK`
+![alt text](image-1.png)
 
 ### 3. Create Student (เพิ่มนักศึกษาใหม่)
 - **URL:** `/api/students`
@@ -81,6 +83,7 @@ npm start
     "major": "SE"
   }
   ```
+![alt text](image-2.png)
 
 ### 4. Update Student Info (แก้ไขข้อมูลส่วนตัว)
 - **URL:** `/api/students/:id`
@@ -96,6 +99,7 @@ npm start
     "major": "CS"
   }
   ```
+![alt text](image-3.png)
 
 ### 5. Update GPA (อัปเดตเกรดเฉลี่ย)
 - **URL:** `/api/students/:id/gpa`
@@ -108,6 +112,7 @@ npm start
     "gpa": 3.75
   }
   ```
+![alt text](image-4.png)
 
 ### 6. Update Status (อัปเดตสถานะการเรียน)
 - **URL:** `/api/students/:id/status`
@@ -120,9 +125,11 @@ npm start
     "status": "graduated"
   }
   ```
+![alt text](image-5.png)
 
 ### 7. Delete Student (ลบข้อมูลนักศึกษา)
 - **URL:** `/api/students/:id`
 - **Method:** `DELETE`
 - **Success Response:** `200 OK`
 - **Condition:** Cannot delete student with `active` status.
+![alt text](image-6.png)

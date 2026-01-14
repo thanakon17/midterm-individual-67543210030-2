@@ -11,7 +11,6 @@ class StudentValidator {
         this.validateStudentCode(student_code);
         this.validateEmail(email);
         this.validateMajor(major);
-        
         return true;
     }
     
@@ -22,7 +21,6 @@ class StudentValidator {
         if (!codePattern.test(code)) {
             throw new Error('Invalid student code format (must be 10 digits)');
         }
-        
         return true;
     }
     
@@ -33,7 +31,6 @@ class StudentValidator {
         if (!emailPattern.test(email)) {
             throw new Error('Invalid email format');
         }
-        
         return true;
     }
     
@@ -44,7 +41,6 @@ class StudentValidator {
         if (!validMajors.includes(major)) {
             throw new Error('Invalid major. Must be one of: CS, SE, IT, CE, DS');
         }
-        
         return true;
     }
     
@@ -54,7 +50,6 @@ class StudentValidator {
         if (gpa === undefined || gpa < 0 || gpa > 4.0) {
             throw new Error('GPA must be between 0.0 and 4.0');
         }
-        
         return true;
     }
     
@@ -64,7 +59,6 @@ class StudentValidator {
         if (!status || !validStatuses.includes(status)) {
             throw new Error('Invalid status. Must be one of: active, graduated, suspended, withdrawn');
         }
-        
         return true;
     }
     
