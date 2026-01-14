@@ -131,4 +131,5 @@ npm start
 - **Method:** `DELETE`
 - **Success Response:** `200 OK`
 - **Condition:** Cannot delete student with `active` status.
+
 ![alt text](image-6.png)
